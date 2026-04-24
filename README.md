@@ -71,8 +71,7 @@ project_folder/
 ## Installation and Setup
 
 1. Clone the repository
-   git clone https://github.com/your-username/django-crud-app.git
-   cd django-crud-app
+   git clone https://github.com/Dipanshugp/Django-CRUD-Web-Application
 
 2. Create a virtual environment
    python -m venv venv
